@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "baseraider-addon",
+  "version": "${version}",
+  "name": "Base Raider",
+  "description": "Multi-server base/stash scanner, smart container looter, auto seller, safety guard, and raid waypoints for Meteor Client.",
+  "authors": [
+    "BaseRaider"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/baseraider/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.baseraider.BaseRaiderAddon"
+    ]
+  },
+  "mixins": [
+    "baseraider.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.11",
+    "meteor-client": "*"
+  }
+}
