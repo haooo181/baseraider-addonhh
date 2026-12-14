@@ -10,4 +10,4 @@ fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-l
 meteor = { module = "meteordevelopment:meteor-client", version.ref = "meteor" }
 
 [plugins]
-fabric-loom = { module = "net.fabricmc:fabric-loom", version.ref = "fabric-loom" }
+fabric-loom = { id = "fabric-loom", version.ref = "fabric-loom" }
